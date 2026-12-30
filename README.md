@@ -1,5 +1,8 @@
 # 🏛️ AI 기반 공공조달 RFP 분석 RAG 시스템 (AI-based-RFP-RAG-System)
 
+> **팀 프로젝트의 공개 사본입니다.** 코드잇 부트캠프 5인 팀 프로젝트이며, 저(malit9999)는 답변 생성 단계(답변 규칙과 거부 형식, 답변·근거·출처 출력, 생성 모델 비교, 도구 연결)를 맡았습니다. 검색·벡터 DB와 평가셋은 팀원이 맡았습니다.
+> 담당자 연락처가 들어 있던 데이터 파일(`data/`)은 이력에서 제외했습니다. 따라서 이 저장소만으로는 실행되지 않습니다. 커밋의 메일 주소와 로컬 경로의 계정명도 바꿨습니다.
+
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/gemma4:e4b-Ollama_Local-000000?style=flat-square&logo=ollama&logoColor=white"/>
